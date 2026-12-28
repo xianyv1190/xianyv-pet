@@ -87,16 +87,36 @@ Windows 桌宠。桌上可以同时有多只，形象用 pet 包换装。这个�
 
 ![内置动画](images/builtin-pets.png)
 
-- 普瑞赛斯 / Priestess
-- 蓝鲸娘
+- Shizuku
+- 予愿安洁莉娜
+- big blue whale
 - 黑鲸娘
-- 巧乐兹
-- 樋口圆香
-- 大选帝侯
-- 斯大林格勒
+- 蓝鲸娘
+- 大肥鱼一品文官
+- 大肥鱼一品武官
+- Dorothy
 - FX战士久留美·加强版
+- gpt-chan
+- GPT-muse
+- 憨包
+- 绯雪
+- Ikaros
+- Knit Gyaru
+- Kurisu
+- Luluka
+- 樋口圆香
+- Makima
+- 马喽（打工人版）
+- 耄耋
+- Miu Meu
+- 奶蛙
+- 普瑞赛斯 / Priestess
+- 巧乐兹
+- Violet
+- 斯大林格勒
+- 雷霆大青蛙
 
-右键「选择动画」可以换成已经导入的另一套。也可以在设定的「动画」里选。
+右键「选择动画」可以换成上面这些默认动画。自己导入的包也会出现在同一菜单里，名字后面带「（导入）」。也可以在设定的「动画」里选。
 
 自己做的 pet 包，用设定里的「导入 zip」或「选择文件夹」。规格见 [pet-pack.md](pet-pack.md)。
 
