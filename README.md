@@ -2,22 +2,22 @@
 
 Windows 桌宠。桌上可以同时有多只，形象用 pet 包换装。这个仓库只放安装包、使用指南和版本日志，不含源码。
 
-当前版本：**2.4.0**
+当前版本：**2.5.0**
 
 ![桌上的两只宠物](images/pets.png)
 
 ## 下载
 
-从 [Releases](https://github.com/yuhao1998/xianyv-pet/releases/latest) 下载最新安装包。
+从 [Releases](https://github.com/xianyv1190/xianyv-pet/releases/latest) 下载最新安装包。
 
-- 桌宠：`xianyv-pet-Setup2.4.exe`
+- 桌宠：`xianyv-pet-Setup2.5.exe`
 - 动画生成器（可选）：`CursorMK2-PetHatch-Setup1.7.exe`
 
 国内如果 GitHub 下载慢，可以把上面的地址前面加上 `https://ghproxy.net/`。
 
 ## 安装
 
-1. 运行 `xianyv-pet-Setup2.4.exe`。安装需要管理员权限。
+1. 运行 `xianyv-pet-Setup2.5.exe`。安装需要管理员权限。
 2. 默认装到 `C:\Program Files\xianyv pet\`。
 3. 安装结束可以立刻启动。也可以勾选开机自启。
 4. 已经装过旧版时，直接覆盖升级。名字、人设、聊天和记忆都还在。
@@ -159,6 +159,7 @@ xianyv pet 支持 [Codex Pets](https://codex-pets.net/#/?q=big&sort=popular&form
 
 各版改动在 [changelog](changelog/) 里。当前版说明：
 
+- [2.5](changelog/xianyv-pet-2.5-开发日志.md)
 - [2.4](changelog/xianyv-pet-2.4-开发日志.md)
 - [2.3](changelog/xianyv-pet-2.3-开发日志.md)
 - [2.2](changelog/xianyv-pet-2.2-开发日志.md)
