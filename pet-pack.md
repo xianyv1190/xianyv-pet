@@ -71,3 +71,5 @@ my-pet/
 ## 导入
 
 设定 → 导入 zip / 选择文件夹。右键「选择动画」里也有「导入 zip…」。也可以把 zip 拖到角色身上。`.zip` 和 `.codex-pet.zip` 都能用。
+
+[Codex Pets](https://codex-pets.net/#/?q=big&sort=popular&format=v2) 上的 v1、v2 包都可以直接下。国内打开这个网站通常要 VPN。下载后不用解压，把 zip 拖到宠物图标上即可。
